@@ -2,8 +2,9 @@
 
 ![Căn phòng 3D và tủ sách kỷ niệm](docs/images/phong-3d.jpg)
 
-Căn phòng 3D xem bằng góc nhìn thứ nhất, chạy ngay trên trình duyệt. Kỷ niệm được cất trên tủ sách: gia đình, bạn bè và mỗi
-năm một cuốn; mở sách ra thì lật từng trang 3D. Làm bằng React Three Fiber.
+Căn phòng 3D chủ đề công nghệ sinh học, xem bằng góc nhìn thứ nhất, chạy ngay trên trình duyệt. Kỷ niệm được cất trên tủ sách: gia đình, bạn bè và mỗi
+năm một cuốn; mở sách ra thì lật từng trang 3D. Có thêm phim ký ức bay dọc
+một sợi DNA từ quá khứ đến hiện tại. Làm bằng React Three Fiber, ánh sáng tính sẵn bằng Blender Cycles.
 
 **Xem tại: <https://nemoriesmx.github.io/memorieslog/>**
 
